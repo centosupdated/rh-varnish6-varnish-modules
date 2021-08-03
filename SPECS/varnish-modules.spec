@@ -3,7 +3,7 @@
 
 Name:    %{?scl:%scl_prefix}varnish-modules
 Version: 0.15.0
-Release: 6%{?dist}
+Release: 7%{?dist}
 Summary: A collection of modules ("vmods") extending Varnish VCL
 
 Group:   System Environment/Daemons
@@ -73,6 +73,9 @@ make check VERBOSE=1
 
 
 %changelog
+* Mon Jul 26 2021 Luboš Uhliarik <luhliari@redhat.com> - 0.15.0-7
+- Related: #1982865 - rebuild for rh-varnish6-varnish rebase
+
 * Fri Jan 31 2020 Lubos Uhliarik <luhliari@redhat.com> - 0.15.0-6
 - Resolves: #1788975 - RFE: updated collection for Varnish 6
 
